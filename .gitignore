@@ -1,3 +1,13 @@
+
 build/
+
+
+.waf*
+.lock-waf*
+
+
+.vscode/
+
+
+__pycache__/
 *.pyc
-.lock-wscript
